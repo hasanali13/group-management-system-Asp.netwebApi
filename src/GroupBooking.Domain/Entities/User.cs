@@ -1,16 +1,10 @@
-﻿namespace GroupBooking.src.GroupBooking.Domain.Entities
+using GroupBooking.Domain.Common;
+
+namespace GroupBooking.Domain.Entities;
+
+public class User : BaseEntity
 {
-    public class User
-    {
-        public Guid UserId { get; set; }
-
-        public string Name { get; set; }
-            
-        public string Email { get; set; }
-
-        public string Password { get; set; } //Hashed password
-
-        public DateTime CreatedDate { get; set; } = DateTime.Now;
-
-    }
+    public string Name { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+    public string PasswordHash { get; set; } = string.Empty;
 }

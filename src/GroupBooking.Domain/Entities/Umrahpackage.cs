@@ -1,28 +1,17 @@
-﻿namespace GroupBooking.src.GroupBooking.Domain.Entities
+using GroupBooking.Domain.Common;
+
+namespace GroupBooking.Domain.Entities;
+
+public class UmrahPackage : BaseEntity
 {
-    public class Umrahpackage
-    {
-        public Guid UmrahpackgeId { get; set; }
-
-        public string packgeName { get; set; }
-
-        public string packgeType { get; set; }
-
-        public int  Durations { get; set; }
-
-        public int Price { get; set; }
-
-        public int Capacity { get; set; }
-
-        public string MeccaHotel { get; set; } 
-
-        public string MedinaHotel { get; set; }
-
-        public DateOnly DepartureDate { get;set; }
-
-        public DateOnly ReturnDate { get;set; }
-
-        public string PackageDescription { get; set; }
-
-    }
+    public string PackageName { get; set; } = string.Empty;
+    public string PackageType { get; set; } = string.Empty;
+    public int Duration { get; set; }
+    public decimal Price { get; set; }
+    public int Capacity { get; set; }
+    public string MeccaHotel { get; set; } = string.Empty;
+    public string MedinaHotel { get; set; } = string.Empty;
+    public DateOnly DepartureDate { get; set; }
+    public DateOnly ReturnDate { get; set; }
+    public string PackageDescription { get; set; } = string.Empty;
 }

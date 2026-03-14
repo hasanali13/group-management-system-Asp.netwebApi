@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="GroupBooking.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/GroupBooking.Application/GroupBooking.Application.csproj" />
+    <Project Path="src/GroupBooking.Domain/GroupBooking.Domain.csproj" />
+    <Project Path="src/GroupBooking.Infrastructure/GroupBooking.Infrastructure.csproj" />
+    <Project Path="src/GroupBooking.Web/GroupBooking.Web.csproj" />
+  </Folder>
 </Solution>
